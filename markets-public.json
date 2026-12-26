@@ -1,44 +1,44 @@
 {
   "source": "KRAKEN_PUBLIC_TICKER",
-  "as_of": "2026-12-26T05:47:00.356932Z",
+  "as_of": "2026-12-26T12:55:59.593322Z",
   "account_data": false,
   "execution_enabled": false,
   "markets": [
     {
       "symbol": "BTC",
-      "last_eur": 45786.8,
-      "bid_eur": 45793.3,
-      "ask_eur": 45793.8
+      "last_eur": 46005.2,
+      "bid_eur": 46012.5,
+      "ask_eur": 46020.5
     },
     {
       "symbol": "ETH",
-      "last_eur": 1457.42,
-      "bid_eur": 1457.49,
-      "ask_eur": 1457.64
+      "last_eur": 1469.51,
+      "bid_eur": 1469.73,
+      "ask_eur": 1469.86
     },
     {
       "symbol": "SOL",
-      "last_eur": 55.96,
-      "bid_eur": 55.94,
-      "ask_eur": 55.95
+      "last_eur": 56.01,
+      "bid_eur": 56.02,
+      "ask_eur": 56.03
     },
     {
       "symbol": "XRP",
-      "last_eur": 0.74906,
-      "bid_eur": 0.74935,
-      "ask_eur": 0.74957
+      "last_eur": 0.75083,
+      "bid_eur": 0.75079,
+      "ask_eur": 0.75107
     },
     {
       "symbol": "DOGE",
-      "last_eur": 0.0459491,
-      "bid_eur": 0.0460051,
-      "ask_eur": 0.0460205
+      "last_eur": 0.0458821,
+      "bid_eur": 0.0458715,
+      "ask_eur": 0.045882
     },
     {
       "symbol": "ADA",
-      "last_eur": 0.119487,
-      "bid_eur": 0.119322,
-      "ask_eur": 0.119408
+      "last_eur": 0.118522,
+      "bid_eur": 0.118435,
+      "ask_eur": 0.118514
     }
   ]
 }
